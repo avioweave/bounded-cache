@@ -1,0 +1,9 @@
+{
+  "name": "@avioweave/bounded-cache",
+  "version": "0.1.0",
+  "description": "Zero-dependency bounded LRU caches for coordinates, maps, and WeakMaps.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "private": false
+}

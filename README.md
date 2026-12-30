@@ -1,7 +1,5 @@
 # AvioWeave Bounded Cache
 
-> **Working codename — not yet confirmed by Lewis.**
-
 Zero-dependency, zero-config bounded LRU caches: a generic `createBoundedCache`,
 plus coordinate-keyed variants (`createCoordinateCache`,
 `createBoundedCoordinateCache`, `createBoundedBigIntCoordinateCache`) for the

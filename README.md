@@ -1,5 +1,8 @@
 # AvioWeave Bounded Cache
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 Zero-dependency, zero-config bounded LRU caches: a generic `createBoundedCache`,
 plus coordinate-keyed variants (`createCoordinateCache`,
 `createBoundedCoordinateCache`, `createBoundedBigIntCoordinateCache`) for the

@@ -3,7 +3,51 @@
   "version": "0.1.0",
   "description": "Zero-dependency bounded LRU caches for coordinates, maps, and WeakMaps.",
   "type": "module",
-  "main": "src/index.ts",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "tsup": "^8.5.0",
+    "vitest": "^4.1.10"
+  },
+  "keywords": [
+    "avioweave",
+    "cache",
+    "lru",
+    "bounded-cache",
+    "coordinate-cache"
+  ],
+  "author": "Lewis Moten",
   "license": "MIT",
+  "homepage": "https://github.com/avioweave/bounded-cache",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/bounded-cache.git"
+  },
+  "bugs": {
+    "url": "https://github.com/avioweave/bounded-cache/issues"
+  },
   "private": false
 }

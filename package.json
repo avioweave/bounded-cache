@@ -49,5 +49,8 @@
   "bugs": {
     "url": "https://github.com/avioweave/bounded-cache/issues"
   },
-  "private": false
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  }
 }
